@@ -8,9 +8,39 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "c0278edc3373e4fddda180db01848299cd77639f",
     "commitName": "feat: birthday service",
     "commitTimestamp": 1762575411893,
     "testId": 0
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763038443209,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763039020722,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763039151254,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "refactoring: extract method sendGreeting",
+    "commitTimestamp": 1763039272413,
+    "testId": 1
   }
 ]

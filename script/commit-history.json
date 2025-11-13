@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "c0278edc3373e4fddda180db01848299cd77639f",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-08T04:16:49.000Z",
       "message": "feat: birthday service",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/c0278edc3373e4fddda180db01848299cd77639f"
     },
     "stats": {
       "total": 242,
@@ -14,6 +14,25 @@
       "date": "2025-11-08"
     },
     "coverage": 91.89,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Alejandro Alvarez",
+    "commit": {
+      "date": "2025-11-13T13:07:51.000Z",
+      "message": "refactoring: extract method sendGreeting",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 22,
+      "additions": 13,
+      "deletions": 9,
+      "date": "2025-11-13"
+    },
+    "coverage": 92.11,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
