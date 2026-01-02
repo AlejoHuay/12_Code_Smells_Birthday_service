@@ -19,12 +19,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "e44b8eb87356f7b103d910c304f248da36d99ce4",
     "author": "Alejandro Alvarez",
     "commit": {
       "date": "2025-11-13T13:07:51.000Z",
       "message": "refactoring: extract method sendGreeting",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/e44b8eb87356f7b103d910c304f248da36d99ce4"
     },
     "stats": {
       "total": 22,
@@ -34,6 +34,25 @@
     },
     "coverage": 92.11,
     "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Alejandro Alvarez",
+    "commit": {
+      "date": "2026-01-02T23:03:59.000Z",
+      "message": "agrego greetingsDelivery y modifico birthdayservice, incompleto",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 28,
+      "additions": 16,
+      "deletions": 12,
+      "date": "2026-01-02"
+    },
+    "coverage": 78.26,
+    "test_count": 6,
     "failed_tests": 0,
     "conclusion": "success"
   }

@@ -38,9 +38,15 @@
     "testId": 1
   },
   {
-    "commitId": "HEAD",
+    "commitId": "e44b8eb87356f7b103d910c304f248da36d99ce4",
     "commitName": "refactoring: extract method sendGreeting",
     "commitTimestamp": 1763039272413,
     "testId": 1
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "agrego greetingsDelivery y modifico birthdayservice, incompleto",
+    "commitTimestamp": 1767395041255,
+    "testId": 2
   }
 ]
